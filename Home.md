@@ -2,7 +2,7 @@ Welcome to the OpenNeural wiki!
 The algorithm strucutre is on my homepage\
 https://sites.google.com/view/gesope/projects/a-i/neural-network-algorithm-explanation?authuser=0\
 ***
-v 1.5.0 
+v 1.5.0\
 It is only cpu version no parallel\
 Loss function options : MPE, MSE, RMSE, Cross entropy, Binary cross entropy, relative entropy\
 Weight initialization : Xavier\
