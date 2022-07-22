@@ -3,7 +3,8 @@ The algorithm strucutre is on my homepage\
 https://sites.google.com/view/gesope/projects/a-i/neural-network-algorithm-explanation?authuser=0
 ***
 ## v 1.5.0
-I teseted DDQN and DQN for ping pong game by using this neural network so, I think v 1.5.0 version is stablized version untill now\
+I teseted DDQN and DQN for ping pong game by using this neural network\
+So, I think v 1.5.0 version is stablized version untill now
 - v1.5.0 is run as cpu by numpy 
 - v1.5.0 doesn't provide parallel and gpgpu
 > future work will inlcude OpenCL, CUDA, multicore and network paralle in matrix calculation
