@@ -5,7 +5,8 @@ https://sites.google.com/view/gesope/projects/a-i/neural-network-algorithm-expla
 ## v 1.5.0
 It is only cpu version no parallel and gpgpu
 - v1.5.0 is run as cpu by numpy 
-- v1.5.0 doesn't provide parallel and gpgpu ! future work will inlcude OpenCL, CUDA, multicore and network paralle in matrix calculation
+- v1.5.0 doesn't provide parallel and gpgpu
+> future work will inlcude OpenCL, CUDA, multicore and network paralle in matrix calculation
 - Activation options : 
 > - "softmax" : softmax between 0 to 1
 > - "sotftmax_normal" : softmax between -1 to 1
