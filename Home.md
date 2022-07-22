@@ -34,6 +34,7 @@ So, I think v 1.5.0 version is stablized version untill now
 > - Xavier : v 1.5.0 version only provide sqaure xavier initialization
 - Optimization options : 
 > - adamRMSP : if adam_rmsp is true, it is working with class variable depened on step
+> - dropout_rate : the percentage dropout for hidden layer (not input and output layer)
 - Other options : 
 > - csv save : save W_layer and B_layer
 > - csv load : load W_layer and B_layer ! should be the same shape
