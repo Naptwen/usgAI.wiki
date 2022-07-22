@@ -7,9 +7,34 @@ It is only cpu version no parallel and gpgpu
 - Learn_start function is one step(iteration)
 - you can get error by get_error() function
 - syms is included for creating you own activation function but I don't recommend
-- Loss function options : MPE, MSE, RMSE, Cross entropy, Binary cross entropy, relative entropy
-- Weight initialization : Xavier
-- Optimization options : AdamRMSP
-- Other options : csv save, load
+- Activation options : 
+> - "softmax" : softmax between 0 to 1
+> - "sotftmax_normal" : softmax between -1 to 1
+> - "max_min limit": between -1 to 1
+> - "normal" : normlization 
+> - "znormal" : znormlization 
+> - "sigomid" : sigmoid function 
+> - "tanh(x)" : arc tangent function
+> - "ReLU" : max(0, x)
+> - "leakReLU" : max(0.3 * x, x) not 0.1
+> - "parametricReLU" : max(-0.3 * x, x) not 0.1
+> - "ReLU:1.0" : (limit max as 1)
+> - "leakReLU:1.0" : (limit max as 1)
+> - "parametricReLU:1.0" : (limit max as 1)
+- Loss function options : 
+> - MPE : Mean percentage error
+> - MSE : Mean square error
+> - RMSE : Root mean square error
+> - CROSS : cross entropy
+> - BINARY_CROSS : binary cross entropy 0 or 1
+> - RELATIVE_ENTROPY : relative cross entropy
+> - DIRECT : directly input error 
+- Weight initialization : 
+> - Xavier : v 1.5.0 version only provide sqaure xavier initialization
+- Optimization options : 
+> - adamRMSP : if adam_rmsp is true, it is working with class variable depened on step
+- Other options : 
+> - csv save : save W_layer and B_layer
+> - csv load : load W_layer and B_layer ! should be the same shape
 ## below v 1.5.0
 Don't use it, new release version is better
