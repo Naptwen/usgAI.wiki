@@ -36,5 +36,6 @@ It is only cpu version no parallel and gpgpu
 - Other options : 
 > - csv save : save W_layer and B_layer
 > - csv load : load W_layer and B_layer ! should be the same shape
+> - Error_optimaization : it is not working in v1.5.0 version
 ## below v 1.5.0
 Don't use it, new release version is better
