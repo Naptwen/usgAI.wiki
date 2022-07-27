@@ -15,7 +15,6 @@ https://sites.google.com/view/gesope/projects/a-i/neural-network-algorithm-expla
 > - "leakReLU:1.0" : (limit max as 1)
 > - "parametricReLU:1.0" : (limit max as 1)
 - Batch normal options : 
-> - "normal" : normlization 
 > - "znormal" : znormlization 
 - Loss function options : 
 > - MPE : Mean percentage error
