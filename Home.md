@@ -11,9 +11,6 @@ https://sites.google.com/view/gesope/projects/a-i/neural-network-algorithm-expla
 > - "ReLU" : max(0, x)
 > - "leakReLU" : max(0.3 * x, x) not 0.1
 > - "parametricReLU" : max(-0.3 * x, x) not 0.1
-> - "ReLU:1.0" : (limit max as 1)
-> - "leakReLU:1.0" : (limit max as 1)
-> - "parametricReLU:1.0" : (limit max as 1)
 - Batch normal options : 
 > - "znormal" : znormlization 
 - Loss function options : 
