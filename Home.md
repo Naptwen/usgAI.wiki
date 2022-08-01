@@ -23,7 +23,8 @@ All active and normal functions can be treated as pointer function for the neura
 > - min_max_normal: min max normlization
 > - bitsoftmax : softmax 0 or 1
 > - softmax : softmax between 0 to 1 by log(x+1)
-- Loss function options (return gradient, error): 
+- Loss function options 
+> give two values(in turple form) gradient, error: 
 > - SIMPLE : y-x, return x
 > - MPE : Mean percentage error
 > - MSE : Mean square error
