@@ -44,7 +44,9 @@ All active and normal functions can be treated as pointer function for the neura
 > - csv save : save W_layer and B_layer
 > - csv load : load W_layer and B_layer ! should be the same shape
 > - user function : make your own activation function then using function pointer in to add_layer function
-
+## v 1.7.0
+This version change some of function as function pointer version
+and the return value will return the output and save it in self.output
 ## v 1.6.0
 This version include new feature normalization for each batch options and merge run function
 - I tested cpu thread and gpgpu (opencl and cuda) but it is slower than cpu version ( cpu avg : 0.004, gpu avg : 0.1, cpu parallel : 0.04)
