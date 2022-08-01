@@ -2,25 +2,37 @@ Welcome to the OpenNeural wiki!
 The algorithm strucutre is on my homepage\
 https://sites.google.com/view/gesope/projects/a-i/neural-network-algorithm-explanation?authuser=0
 ***
+- ETC function:
+> - shannon_entropy : calculate channon entropy x must be between 0 to 1
+> - drop_Out : input list and randomly make 0 by drop_per variable
+> - JSD : Jensen-Shannon Divergence
+> - KLD : Kullback-Leibler Divergence
+All active and normal functions can be treated as pointer function for the neural network add_layer function
 - Activation options : 
-> - "softmax" : softmax between 0 to 1
-> - "sotftmax_normal" : softmax between -1 to 1
-> - "max_min limit": between -1 to 1
-> - "sigomid" : sigmoid function 
-> - "tanh(x)" : arc tangent function
-> - "ReLU" : max(0, x)
-> - "leakReLU" : max(0.3 * x, x) not 0.1
-> - "parametricReLU" : max(-0.3 * x, x) not 0.1
-- Batch normal options : 
-> - "znormal" : znormlization 
-- Loss function options : 
+> if (gradient = True)  then return gradient of activation function
+> - linear_x : input x output x gradient 1
+> - logp1_x : input x output log(x+1) gradient 1/(x+1)
+> - arctan : arc tangent function
+> - sigomid : sigmoid function 
+> - ReLU : max(0, x)
+> - parametricReLU : max(a * x, x) (a is base on user)
+> - leakReLU : max(0.03 * x, x) not 0.1
+- Batch normal options :
+> if (gradient = True)  then return gradient of normalization
+> - znormal : znormlization 
+> - min_max_normal: min max normlization
+> - bitsoftmax : softmax 0 or 1
+> - softmax : softmax between 0 to 1 by log(x+1)
+- Loss function options (return gradient, error): 
+> - SIMPLE : y-x, return x
 > - MPE : Mean percentage error
 > - MSE : Mean square error
+> - MSE2 : Mean square error but 2 instead of N
 > - RMSE : Root mean square error
-> - CROSS : cross entropy
+> - HUBER : Huber error
+> - CROSS_ENTROPY : cross entropy
 > - BINARY_CROSS : binary cross entropy 0 or 1
 > - RELATIVE_ENTROPY : relative cross entropy
-> - DIRECT : directly input error 
 - Weight initialization : 
 > - xavier_initialization : xavier uniformal normal initialization
 > - he_initialization : he uniformal normal initialization
