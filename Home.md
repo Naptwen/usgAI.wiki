@@ -90,14 +90,9 @@ you must run this function after the finish to create layer
 * ___B_layer(np.ndarray)_ - the replace layer for the bias
 
 # OPTIONS
-- ETC function:
-> - shannon_entropy : calculate Shannon entropy x must be between 0 to 1
-> - drop_Out : input list and randomly make 0 by drop_per variable
-> - JSD: Jensen-Shannon Divergence
-> - KLD: Kullback-Leibler Divergence
 All active and normal functions can be treated as pointer functions for the neural network add_layer function
 - Activation options : 
-> if (gradient = True)  then return gradient of activation function
+* if (gradient = True)  then return gradient of activation function
 > - linear_x : input x output x gradient 1
 > - logp1_x : input x output log(x+1) gradient 1/(x+1)
 > - arctan : arc tangent function
@@ -106,9 +101,9 @@ All active and normal functions can be treated as pointer functions for the neur
 > - parametricReLU : max(a * x, x) (a is base on user)
 > - leakReLU : max(0.03 * x, x) not 0.1
 - Batch normal options :
-> if (gradient = True)  then return gradient of normalization
+* if (gradient = True)  then return gradient of normalization
 > - znormal : znormlization 
-> - min_max_normal: min max normlization
+> - min_max_normal: min max normalization
 > - bitsoftmax : softmax 0 or 1
 > - softmax : softmax between 0 to 1 by log(x+1)
 - Loss function options 
@@ -122,18 +117,22 @@ All active and normal functions can be treated as pointer functions for the neur
 > - PSEUDO_HUBER : Smooth style Huber error
 > - CROSS_ENTROPY : cross entropy
 > - BINARY_CROSS : binary cross entropy 0 or 1
-> - RELATIVE_ENTROPY : relative cross entropy
+> - RELATIVE_ENTROPY : relative cross-entropy
 - Weight initialization : 
-> - xavier_initialization : xavier uniformal normal initialization
-> - he_initialization : he uniformal normal initialization
+> - xavier_initialization : Xavier uniform normal initialization
+> - he_initialization : he uniform normal initialization
 - Optimization options : 
 > - ADAM : Adam optimization
 > - NADAM : Nesterov Adam optimization
 > - dropout_rate : the percentage dropout for hidden layer (not input and output layer)
 - Other options : 
-> - numpy_save : save W_layer and B_layer
-> - numpy_load : load W_layer and B_layer ! should be the same shape
 > - user function : make your own activation function then using function pointer in to add_layer function
+
+# ETC function:
+> - shannon_entropy : calculate Shannon entropy x must be between 0 to 1
+> - drop_Out : input list and randomly make 0 by drop_per variable
+> - JSD: Jensen-Shannon Divergence
+> - KLD: Kullback-Leibler Divergence
 
 ## v 1.7.0
 This version change some of the function as the function pointer version
