@@ -11,7 +11,7 @@ https://sites.google.com/view/gesope/projects/a-i/neural-network-algorithm-expla
 ``` __cpu_back ``` 
 > running backpropagation by cpu. Update weight and bias layer
 
-# public function
+## Public function
 ```run(input_val, drop_rate)```
 > forward for the neural network then return the output value from the last layer
 * _input_val (np.ndarray)_ - input values for input layer
