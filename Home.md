@@ -134,6 +134,10 @@ All active and normal functions can be treated as pointer functions for the neur
 > - JSD: Jensen-Shannon Divergence
 > - KLD: Kullback-Leibler Divergence
 
+## v 1.7.1
+Complete the RL learning for catching ball
+!(https://drive.google.com/file/d/1ruCUVY1hRU8WhJ02nx3SsLtwhBVMkm0D/view?usp=sharing)
+
 ## v 1.7.0
 This version change some of the function as the function pointer version
 and the return value will return the output and save it in self. output
