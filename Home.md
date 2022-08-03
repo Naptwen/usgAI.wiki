@@ -2,16 +2,14 @@ Welcome to the OpenNeural wiki!
 The algorithm structure is on my homepage\
 https://sites.google.com/view/gesope/projects/a-i/neural-network-algorithm-explanation?authuser=0
 
-# Functions
-
-## Private function
+# Private function
 ```__cpu_run ``` 
 > running forward by cpu return deepcopy of forward result
 
 ``` __cpu_back ``` 
 > running backpropagation by cpu. Update weight and bias layer
 
-## Public function
+# Public function
 ```run(input_val, drop_rate)```
 > forward for the neural network then return the output value from the last layer
 * _input_val (np.ndarray)_ - input values for input layer
@@ -91,7 +89,7 @@ you must run this function after the finish to create layer
 * ___W_layer(np.ndarray)_ - the replace layer for the weight
 * ___B_layer(np.ndarray)_ - the replace layer for the bias
 
-***
+# OPTIONS
 - ETC function:
 > - shannon_entropy : calculate Shannon entropy x must be between 0 to 1
 > - drop_Out : input list and randomly make 0 by drop_per variable
