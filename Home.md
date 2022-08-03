@@ -31,6 +31,7 @@ All active and normal functions can be treated as pointer function for the neura
 > - MSE2 : Mean square error but 2 instead of N
 > - RMSE : Root mean square error
 > - HUBER : Huber error
+> - PSEUDO_HUBER : Smooth style Huber error
 > - CROSS_ENTROPY : cross entropy
 > - BINARY_CROSS : binary cross entropy 0 or 1
 > - RELATIVE_ENTROPY : relative cross entropy
@@ -38,11 +39,12 @@ All active and normal functions can be treated as pointer function for the neura
 > - xavier_initialization : xavier uniformal normal initialization
 > - he_initialization : he uniformal normal initialization
 - Optimization options : 
-> - adamRMSP : if adam_rmsp is true, it is working with class variable depened on step
+> - ADAM : Adam optimization
+> - NADAM : Nesterov Adam optimization
 > - dropout_rate : the percentage dropout for hidden layer (not input and output layer)
 - Other options : 
-> - csv save : save W_layer and B_layer
-> - csv load : load W_layer and B_layer ! should be the same shape
+> - numpy_save : save W_layer and B_layer
+> - numpy_load : load W_layer and B_layer ! should be the same shape
 > - user function : make your own activation function then using function pointer in to add_layer function
 ## v 1.7.0
 This version change some of function as function pointer version
