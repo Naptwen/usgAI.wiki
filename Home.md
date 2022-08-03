@@ -92,7 +92,7 @@ you must run this function after the finish to create layer
 # OPTIONS
 All active and normal functions can be treated as pointer functions for the neural network add_layer function
 - Activation options : 
-* if (gradient = True)  then return gradient of activation function
+> if (gradient = True)  then return gradient of activation function
 > - linear_x : input x output x gradient 1
 > - logp1_x : input x output log(x+1) gradient 1/(x+1)
 > - arctan : arc tangent function
@@ -101,7 +101,7 @@ All active and normal functions can be treated as pointer functions for the neur
 > - parametricReLU : max(a * x, x) (a is base on user)
 > - leakReLU : max(0.03 * x, x) not 0.1
 - Batch normal options :
-* if (gradient = True)  then return gradient of normalization
+> if (gradient = True)  then return gradient of normalization
 > - znormal : znormlization 
 > - min_max_normal: min max normalization
 > - bitsoftmax : softmax 0 or 1
