@@ -3,7 +3,7 @@ The algorithm structure is on my homepage\
 https://sites.google.com/view/gesope/projects/a-i/neural-network-algorithm-explanation?authuser=0
 # How to install
 1. install git
-2. in command(terminal) pip install git+this code url
+2. in command(terminal) pip install git+https://github.com/Naptwen/usgAI.git
 # openRL
 >```openRL```
 > this is a class for declaring the reinforcement 
