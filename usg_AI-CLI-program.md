@@ -21,16 +21,16 @@ This is for example option
 * PPO : this indicates the PPO RL model
 * RL : this indicates the environment rule
 ## Order of creating and run
-1. ```--create n``` : Creating neural network 3 different files. 
-ex) A.json, B.json, C.json.
-*** For SAC, B and C are should be the same file so after creating B.json copy it as C.
-2. ```--create s``` : Creating the SAC RL model with the above created 3 different neural network
-ex) D.json, it includes all neural network data and also the model data.
-3. ```--create r``` : Creating the root rule.
-ex) R.json, it is the file that has the root rule for the environment file.
-4. ```--run [model file] [rule file] [max iteration]
-ex) ```--run D.json R.json 10000``` max iteration indicates the maximum of each episode.
-5. If the machine learning is finished writing the save file name
+1. ```--create n```: Creating neural network 3 different files. \
+ex) A.json, B.json, C.json.\
+*** For SAC, B and C are should be the same file so after creating B.json copy it as C.\
+2. ```--create s```: Creating the SAC RL model with the above created 3 different neural networks \
+ex) D.json, it includes all neural network data and also the model data.\
+3. ```--create r```: Creating the root rule.\
+ex) R.json, it is the file that has the root rule for the environment file.\
+4. ```--run [model file] [rule file] [max iteration]```\
+ex) ```--run D.json R.json 10000``` max iteration indicates the maximum of each episode.\
+5. If the machine learning is finished write the save file name\
 You can also directly edit the model file and environment rule file
 ### Direct editing data file
 * the model file (json is not required, any format should be like below)
