@@ -34,7 +34,7 @@ ex) ```--run D.json R.json 10000``` max iteration indicates the maximum of each 
 You can also directly edit the model file and environment rule file
 ### Direct editing data file
 * the model file (json is not required, any format should be like below)
-```json
+```txt
 [{
 	"Model":{
 		"model_name":[(str)], <--- this is RL model type
@@ -73,7 +73,7 @@ You can also directly edit the model file and environment rule file
 * environment rule base file
 For generalizing the reinforcement of machine learning in different environments, 
 I made the rule that follows below
-```json
+```txt
 {
    ///the sequence matter! the order of episodes is following the order of writing.
     "episode_xxxx":[{  <--- this episode should be in front of the header, the first episode 7 words are important others are just for using distinguish.
