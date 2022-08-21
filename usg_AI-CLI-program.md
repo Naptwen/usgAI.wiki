@@ -1,11 +1,11 @@
 # functions
-* --license : this shows the license
-* --example : this shows the created example 
-* --client : this is not working for v1.0.0 alpha
-* --server : this is not working for v1.0.0 alpha
-* --create [type] : this creates the neural network, RL model and environment rule
-* --check [type] : this displays the created file for neural network, RL model and environment file
-* -- how2use : this shows how to use this program
+* ```--license```: this shows the license
+* ```--example``` : this shows the created example 
+* ```--client``` : this is not working for v1.0.0 alpha
+* ```--server``` : this is not working for v1.0.0 alpha
+* ```--create [type]``` : this creates the neural network, RL model and environment rule
+* ```--check [type]``` : this displays the created file for neural network, RL model and environment file
+* ```--how2use``` : this shows how to use this program
 ## options
 ### mode
 This is for example option
