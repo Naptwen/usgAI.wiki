@@ -70,6 +70,7 @@ You can also directly edit the model file and environment rule file
 }
 }]
 ```
+_(I don't recommend writing the directly neural net file, please using my editor)_
 * environment rule base file
 For generalizing the reinforcement of machine learning in different environments, 
 I made the rule that follows below
