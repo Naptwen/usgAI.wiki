@@ -34,7 +34,7 @@ This is for example option
 * ```TEST(t)```: this is used to create the example files for Rule base CNN + SAC 5x5x5 space
 ___
 # Neueral network option list
-![screen2 v1 0 5](https://user-images.githubusercontent.com/47798805/186268174-317b1d89-774c-425f-ae98-2527ec11626a.PNG)
+![screen2 v1 0 5](https://user-images.githubusercontent.com/47798805/186269170-0972abf2-c912-49c8-82a5-3cf0db270404.PNG)
 ![screen3 v1 0 5](https://user-images.githubusercontent.com/47798805/186268573-700ddedf-c6da-4d5b-a961-8da0130d9fec.PNG)
 ___
 # Convolutional network layer option list
