@@ -11,8 +11,8 @@
 This is for example option
 * RULR: this shows the machine learning base on the example_enviro.json and example_model.json file
 ### func
-_* ENV : this is not working for v1.x.x alpha_
-_* RWD : this is not working for v1.x.x alpha_
+* ENV : _this is not working for v1.x.x alpha_
+* RWD : _this is not working for v1.x.x alpha_
 ### type
 * NET : this indicates the neural network
 * SAC : this indicates the SAC RL model (incompleted)
