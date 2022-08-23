@@ -21,8 +21,10 @@ This is for example option
 * ```PPO(p)``` : this indicates the PPO RL model
 * ```RUL(r)``` : this indicates the environment rule
 * ```TEST(t)```: this is using for creat function example file for CNN with SAC and Rule evniroments for 5x5x5 3D discrete space
+___
+* change the example_model.json file for ```--example R```\
 (you can easily edit the example_model.json file for various test for --example R)
-ex) 
+ex)\
 ```cpp
 	"Model":{
 		"model_name":["DQN"], // change the model name from SAC to DQN it work as DQN
