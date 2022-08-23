@@ -1,4 +1,4 @@
-# functions
+# Functions
 * ```--license```: this shows the license
 * ```--example``` : this shows the created example 
 * ```--client``` : _this is not working for v1.x.x alpha_
@@ -6,7 +6,7 @@
 * ```--create [type]``` : this creates the neural network, RL model and environment rule
 * ```--check [type]``` : this displays the created file for neural network, RL model and environment file
 * ```--how2use``` : this shows how to use this program
-## options
+## Options
 ### mode
 This is for example option
 * ``RUL(r)``: this shows the machine learning base on the example_enviro.json and example_model.json file
