@@ -1,26 +1,26 @@
 # functions
 * ```--license```: this shows the license
 * ```--example``` : this shows the created example 
-* ```--client``` : this is not working for v1.0.0 alpha
-* ```--server``` : this is not working for v1.0.0 alpha
+* ```--client``` : _this is not working for v1.x.x alpha_
+* ```--server``` : _this is not working for v1.x.x alpha_
 * ```--create [type]``` : this creates the neural network, RL model and environment rule
 * ```--check [type]``` : this displays the created file for neural network, RL model and environment file
 * ```--how2use``` : this shows how to use this program
 ## options
 ### mode
 This is for example option
-* RULR: this shows the machine learning base on the example_enviro.json and example_model.json file
+* ``RUL(r)``: this shows the machine learning base on the example_enviro.json and example_model.json file
 ### func
-* ENV : _this is not working for v1.x.x alpha_
-* RWD : _this is not working for v1.x.x alpha_
+* ```ENV(e)``` : _this is not working for v1.x.x alpha_
+* ```RWD(r)``` : _this is not working for v1.x.x alpha_
 ### type
-* NET : this indicates the neural network
-* SAC : this indicates the SAC RL model (incompleted)
-* DQN : this indicates the DQN RL model (random shuffle with greedy epsilon)
-* CNN : this indicates the CNN layer for Neural Networks
-* PPO : this indicates the PPO RL model
-* RUL : this indicates the environment rule
-* TEST: this is using for creat function example file for CNN with SAC and Rule evniroments for 5x5x5 3D discrete space
+* ```NET(n)``` : this indicates the neural network
+* ```SAC(s)``` : this indicates the SAC RL model (incompleted)
+* ```DQN(d)``` : this indicates the DQN RL model (random shuffle with greedy epsilon)
+* ```CNN(c)``` : this indicates the CNN layer for Neural Networks
+* ```PPO(p)``` : this indicates the PPO RL model
+* ```RUL(r)``` : this indicates the environment rule
+* ```TEST(t)```: this is using for creat function example file for CNN with SAC and Rule evniroments for 5x5x5 3D discrete space
 (you can easily edit the example_model.json file for various test for --example R)
 ex) 
 ```cpp
