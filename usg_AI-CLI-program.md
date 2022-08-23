@@ -20,27 +20,15 @@ This is for example option
 * ```CNN(c)``` : this indicates the CNN layer for Neural Networks
 * ```PPO(p)``` : this indicates the PPO RL model
 * ```RUL(r)``` : this indicates the environment rule
-* ```TEST(t)```: this is using for creat function example file for CNN with SAC and Rule evniroments for 5x5x5 3D discrete space
+* ```TEST(t)```: this is used to create the example files for Rule base CNN + SAC 5x5x5 grid 
 ___
-* change the example_model.json file for ```--example R```\
+* How to change the example_model.json file for ```--example R```\
 (you can easily edit the example_model.json file for various test for --example R)
-ex)\
-```cpp
-	"Model":{
-		"model_name":["DQN"], // change the model name from SAC to DQN it work as DQN
-		"discount_rate":[0.99],
-		"update_rate":[0.01],
-		"replay_size":[32],
-		"minibatch_size":[12],
-		"value_update_frequency":[5],
-		"target_update_frequency":[10]
-	},
-       "Neural":{
-                "active_layer":[...,"X"], //since it is DQN change the last from SOFTMAX to X
-                ...
-                "loss_function":["MSE2"]  //since it is DQN change the lostt(cost) function from KLD to MSE2
-```
-In PPO case
+* **DQN model**\
+```"Model":{"model_name":["DQN"]``` Change the model name from SAC to DQN it work as DQN\
+```"Neural":{"active_layer":[...,"X"]``` Since it is DQN change the last from SOFTMAX to X\
+```"loss_function":["MSE2"]``` Since it is DQN change the loss(cost) function from KLD to MSE2
+* **PPO model**\
 you can use the same model but change the ```"model_name":["PPO"]```
 
 ## Order of creating and run
