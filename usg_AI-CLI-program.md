@@ -1,3 +1,14 @@
+# V1.0.5
+* Inner base the extra reward which base on metric sharp reward system (it will be remove) 
+* Socket TCP/IP multicast network is not working
+* CNN is not working for multiple channels now (only one channel is allowed)
+* CNN kernel is 3x3 with 1 stride, padding size also 1 with 0, and pooling size is 2x2 with 2 strides.
+* model and environment setting file not necessary
+ to be JSON; it is just for showing how to write the structure for data
+* Working in fix some bugs, Linux network socket and fix algorithms..
+___
+![screen v1 0 5](https://user-images.githubusercontent.com/47798805/186267476-8c950908-5945-46db-9cad-b9aecb8950b0.PNG)
+___
 # Functions
 * ```--license```: this shows the license
 * ```--example``` : this shows the created example 
@@ -20,7 +31,15 @@ This is for example option
 * ```CNN(c)``` : this indicates the CNN layer for Neural Networks
 * ```PPO(p)``` : this indicates the PPO RL model
 * ```RUL(r)``` : this indicates the environment rule
-* ```TEST(t)```: this is used to create the example files for Rule base CNN + SAC 5x5x5 grid 
+* ```TEST(t)```: this is used to create the example files for Rule base CNN + SAC 5x5x5 space
+___
+# Neueral network option list
+![screen2 v1 0 5](https://user-images.githubusercontent.com/47798805/186268174-317b1d89-774c-425f-ae98-2527ec11626a.PNG)
+![screen3 v1 0 5](https://user-images.githubusercontent.com/47798805/186268573-700ddedf-c6da-4d5b-a961-8da0130d9fec.PNG)
+___
+# Convolutional network layer option list
+![screen4 v1 0 5](https://user-images.githubusercontent.com/47798805/186268860-e283ae6d-16d1-4ed0-a72c-c402ad78cea1.PNG)
+
 ___
 * How to change the example_model.json file for ```--example R```\
 (you can easily edit the example_model.json file for various test for --example R)
