@@ -9,17 +9,18 @@
 ## options
 ### mode
 This is for example option
-* FUNC : this shows the machine learning base on the created function
-* RWD : this shows the machine learning base on the example_enviro.json and example_model.json file
+* RULR: this shows the machine learning base on the example_enviro.json and example_model.json file
 ### func
-* ENV : this is not working for v1.0.0 alpha
-* RWD : this is not working for v1.0.0 alpha
+_* ENV : this is not working for v1.x.x alpha_
+_* RWD : this is not working for v1.x.x alpha_
 ### type
 * NET : this indicates the neural network
-* SAC : this indicates the SAC RL model
-* DQN : this indicates the DQN RL model
+* SAC : this indicates the SAC RL model (incompleted)
+* DQN : this indicates the DQN RL model (random shuffle with greedy epsilon)
+* CNN : this indicates the CNN layer for Neural Networks
 * PPO : this indicates the PPO RL model
-* RL : this indicates the environment rule
+* RUL : this indicates the environment rule
+* TEST: this is using for creat function example file for CNN with SAC and Rule evniroments for 5x5x5 3D discrete space
 ## Order of creating and run
 1. ```--create n```: Creating neural network 3 different files. \
 ex) A.json, B.json, C.json.\
