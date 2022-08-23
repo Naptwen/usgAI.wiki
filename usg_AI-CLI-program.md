@@ -1,4 +1,4 @@
-# V1.0.5
+# V1.0.5 --alpha
 * Inner base the extra reward which base on metric sharp reward system (it will be remove) 
 * Socket TCP/IP multicast network is not working
 * CNN is not working for multiple channels now (only one channel is allowed)
