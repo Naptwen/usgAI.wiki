@@ -48,7 +48,7 @@ ___
 
 ## Example using
 1. ```--create t```: Creating model and environment file\
-2. ```--example r```: run example\
+2. ```--run ex```: run example\
 3. If the episode ends, it gives ``example_result.json```
 ### Direct editing data file
 * The model file (JSON is not required, any format should be like below)
