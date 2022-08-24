@@ -47,9 +47,9 @@ ___
 ```"loss_function":["SURROGATE"]``` Since it is PPO change the loss(cost) function from KLD to SURROGATE
 
 ## Example using
-1. ```--create t```: Creating model and environment file\
-2. ```--run ex```: run example\
-3. If the episode ends, it gives ``example_result.json```
+1. ```--create t```: Creating model and environment file
+2. ```--run ex```: run the example
+3. If the episode ends, it gives ``example_result.txt```
 ### Direct editing data file
 * The model file (JSON is not required, any format should be like below)
 ```c
