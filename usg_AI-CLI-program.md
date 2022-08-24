@@ -59,7 +59,7 @@ ___
 * The model file (JSON is not required, any format should be like below)
 ```c
 [{
-	"Model":{
+	"Model":{ // this indicates the structure of the RL model
 		"model_name":[(str)], // this is RL model type
 		"discount_rate":[(float)], // this is discount rate for RL learning
 		"update_rate":[(float)], // this is target update rate for soft update algorithm
@@ -69,26 +69,33 @@ ___
 		"target_update_frequency":[(int)] // this is old agent neural network update frequency
 	}
 },{
-	"Neural":{
-		"w_layer":[comma seperated array(float)], // this is the weight layer 
-		"b_layer":[comma seperated array(float)], // this is the bias layer
-		"z_layer":[comma seperated array(float)], // this is linear vector layer
-		"x_layer":[comma seperated array(float)], // this is variable layer for activation function
-		"a_layer":[comma seperated array(float)], // this is the activation function result layer
-		"vtw_layer":[comma seperated array(float)], // this is used for the weight in the Adam and Nadam velocity layer
-		"mtw_layer":[comma seperated array(float)], // this is used for the weight in the Adam and Nadam momentum layer
-		"vtb_layer":[comma seperated array(float)], // this is used for the bias in the Adam and Nadam velocity layer
-		"mtb_layer":[comma seperated array(float)], // this is used for the bias in the Adam and Nadam momentum layer
-		"gE_layer":[comma seperated array(float)], // this is using for the gradient descent layer 
-		"layer_shape":[comma seperated array(int)], // this is the layer shape for each layer (first is input and last is output)
-		"normal_layer":[comma seperated array(str)], // this is the normalization function for batch layer
-		"active_layer":[comma seperated array(str)], // this is the activation function layer
+	"Neural":{ // this indicates the neural network of agent for the model can be multiple
+		"w_layer":[comma separated array(float)], // this is the weight layer 
+		"b_layer":[comma separated array(float)], // this is the bias layer
+		"z_layer":[comma separated array(float)], // this is linear vector layer
+		"x_layer":[comma separated array(float)], // this is variable layer for activation function
+		"a_layer":[comma separated array(float)], // this is the activation function result layer
+		"vtw_layer":[comma separated array(float)], // this is used for the weight in the Adam and Nadam velocity layer
+		"mtw_layer":[comma separated array(float)], // this is used for the weight in the Adam and Nadam momentum layer
+		"vtb_layer":[comma separated array(float)], // this is used for the bias in the Adam and Nadam velocity layer
+		"mtb_layer":[comma separated array(float)], // this is used for the bias in the Adam and Nadam momentum layer
+		"gE_layer":[comma separated array(float)], // this is using for the gradient descent layer 
+		"layer_shape":[comma separated array(int)], // this is the layer shape for each layer (first is input and last is output)
+		"normal_layer":[comma separated array(str)], // this is the normalization function for batch layer
+		"active_layer":[comma separated array(str)], // this is the activation function layer
 		"learning_rate":[(float)], // this is learning rate
 		"gradient_cliiping":[(float)], // this is gradient norm clipping 0 is recommended
 		"drop_out_rate":[(float)], // this is dropout rate (v1.0.0) is not working
 		"learning_optimization":[(str)], // this is learning optimization function 
 		"optimization_reset":[(int)], // this is reset frequency for the optimization per learning
 		"loss_function":[(str)] // this is loss(cost) function
+	},
+        "CNN":{ // this is a convolutional layer for the above neural network can be multiple 
+		"input":[(float),(float)], // v1.x.x version not consider the channel, the first is height of data and the second is width
+		"order_0":[(str)], //the first layer
+		"order_1":[(str)], //the second layer
+		"order_2":[(str)], //the third layer
+		"out_size":[(int)] //the flattened full layer size (Although you edit it, the program automatically calculates the output size by itself)
 	}
 }
 }]
@@ -114,10 +121,10 @@ I made the rule that follows below
         "state_setting" : { // this is the as same as above
             "lbd":[comma separated array(float)], // this is the lower bound for the state, the state of the machine can't be less or equal to the lower bound. If some elements of its state array, that elements of the state array which is outside of boundedness reset to the previous status. As same as the explanation of the root, you can give different boundaries by writing in an episode state setting.
             "ubd":[comma separated array(float)], // this is the upper bound for the state, the state of the machine can't be greater or equal to the upper bound. If some elements of its state array, that elements of the state array which is outside of boundedness reset to the previous status. As same as the explanation of the root, you can give different boundaries by writing in an episode state setting.
-            "ini":[comma separated array(float)], // this is the initial state for each episode, if you set this in the root and didn't write in the episode, every time after termination of the episode its state is initialized the same state. If you want to give a different initial state, set it in the episode you want to have a different initial state.
+            "ini":[comma separated array(float)], // this is the initial state for each episode, if you set this in the root and didn't write in the episode, every time after termination of the episode it's state is initialized the same state. If you want to give a different initial state, set it in the episode you want to have a different initial state.
         "ter":[comma separated array(float)] // this is the termination condition for the state when the episode is terminated but if not, it runs until the maximum iteration. it is not necessary and you can also set it separately in each episode.
         },
-        "action_setting" : { // this is the action that can be played by a machine, the number of actions must be as same as the output layer size.
+        "action_setting": { // this is the action that can be played by a machine, the number of actions must be as same as the output layer size.
             "keyword1":[comma separated array(float)], <-- the keywords are just for distinction, the most important part is the array, the array should be the same size as the state that is given (input layer size). The action array change the state such as the [1,0,0,0] is change state [1,1,0,0] to [2,1,0,0].
             "keyword2":[comma separated array(float)],
             "keyword3":[comma separated array(float)],
