@@ -16,8 +16,8 @@ ___
 * ```--run``` : run the file or run the example
 * ```--client``` : _this is not working for v1.x.x alpha_
 * ```--server``` : _this is not working for v1.x.x alpha_
-* ```--create [type]``` : this creates the neural network, RL model and environment rule
-* ```--check [type]``` : this displays the created file for neural network, RL model and environment file
+* ```--create [type]``` : this creates the neural network, RL model, and environment rule
+* ```--check [type]``` : this displays the created file for the neural network, RL model, and environment file
 * ```--how2use``` : this shows how to use this program
 ## type
 * ```NET(n)``` : this indicates the neural network
@@ -29,9 +29,10 @@ ___
 ## etc
 It is difficult to set all rewards for the machine learning rules.\
 So I made some functions for undetermined rewards.\
-* ```"SHARP"```: this is extra reward function it measures the metric for each reward and then calculates the extra reward\
+* ```NONE```: this follows only the rule base reward policy.
+* ```"SHARP"```: this is an extra reward function it measures the metric for each reward and then calculates the extra reward\
 In other words, the closer to a positive reward it loses the small the reward point, and the closer to a negative reward lose the bigger the reward.
-* ```"TEMPER```: this is extra reward function it compare previous state and current state then calculates
+* ```"TEMPER"```: this is an extra reward function it compares the previous state and the current state and then calculates
 the extra reward\
 In other words, if it shows a big step it gains a reward but if it shows a small step or don't change the state it does not gain a reward.
 ___
@@ -47,8 +48,8 @@ ___
 
 ## Example using
 1. ```--create t```: Creating model and environment file\
-2. ```--example r``` : run example\
-3. If the episode is end, it gives ``example_result.json```
+2. ```--example r```: run example\
+3. If the episode ends, it gives ``example_result.json```
 ### Direct editing data file
 * The model file (JSON is not required, any format should be like below)
 ```c
