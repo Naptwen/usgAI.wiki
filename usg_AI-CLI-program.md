@@ -7,24 +7,17 @@
 * Working in fix some bugs, Linux network socket, and fixing algorithms.
 * Example test is based on 3 x 6 grid world with 1 channel, output layer is 3 
 ___
-![screen v1 0 5](https://user-images.githubusercontent.com/47798805/186267476-8c950908-5945-46db-9cad-b9aecb8950b0.PNG)
+![image](https://user-images.githubusercontent.com/47798805/186520745-8676a006-73f2-46d1-afe6-580e72909eea.png)
 ___
 # Functions
 * ```--license```: this shows the license
-* ```--example``` : this shows the created example 
+* ```--run``` : run the file or run the example
 * ```--client``` : _this is not working for v1.x.x alpha_
 * ```--server``` : _this is not working for v1.x.x alpha_
 * ```--create [type]``` : this creates the neural network, RL model and environment rule
 * ```--check [type]``` : this displays the created file for neural network, RL model and environment file
 * ```--how2use``` : this shows how to use this program
-## Options
-### mode
-This is for example option
-* ``RUL(r)``: this shows the machine learning base on the example_enviro.json and example_model.json file
-### func
-* ```ENV(e)``` : _this is not working for v1.x.x alpha_
-* ```RWD(r)``` : _this is not working for v1.x.x alpha_
-### type
+## type
 * ```NET(n)``` : this indicates the neural network
 * ```SAC(s)``` : this indicates the SAC RL model (incompleted)
 * ```DQN(d)``` : this indicates the DQN RL model (random shuffle with greedy epsilon)
@@ -33,12 +26,14 @@ This is for example option
 * ```RUL(r)``` : this indicates the environment rule
 * ```TEST(t)```: this is used to create the example files for Rule base CNN + SAC 5x5x5 space
 ___
-# Neueral network option list
-![screen2 v1 0 5](https://user-images.githubusercontent.com/47798805/186269170-0972abf2-c912-49c8-82a5-3cf0db270404.PNG)
-![screen3 v1 0 5](https://user-images.githubusercontent.com/47798805/186268573-700ddedf-c6da-4d5b-a961-8da0130d9fec.PNG)
+## Neural network creating
+![image](https://user-images.githubusercontent.com/47798805/186521116-c693677c-4256-41da-9266-d69e959ed22c.png)\
+![image](https://user-images.githubusercontent.com/47798805/186522036-4d7c3d08-f8f3-443f-b62a-1cdc3010d2f7.png)\
+![image](https://user-images.githubusercontent.com/47798805/186522189-8e7df3ac-cf41-43c9-a905-15bdbcc4e38c.png)\
+![image](https://user-images.githubusercontent.com/47798805/186522322-6561d76d-0aed-40df-a9b4-5209d84f633d.png)
+
 ___
-# Convolutional network layer option list
-![screen4 v1 0 5](https://user-images.githubusercontent.com/47798805/186268860-e283ae6d-16d1-4ed0-a72c-c402ad78cea1.PNG)
+## Convolutional network layer option list
 
 ___
 * How to change the example_model.json file for ```--example R```\
