@@ -1,11 +1,11 @@
-# V1.0.5 --alpha
-* Inner base the extra reward which base on metric sharp reward system (it will be remove) 
-* Socket TCP/IP multicast network is not working
+# V1.1.0 --alpha
+* FIX algorithm for PPO (now you must use a surrogate algorithm for it) and SAC (double Q critic minimum selection is fixed)
+* Inner base the extra reward which bases on a metric sharp reward system (it will be removed) 
+* Socket TCP/IP multicast network is removed
 * CNN is not working for multiple channels now (only one channel is allowed)
 * CNN kernel is 3x3 with 1 stride, padding size also 1 with 0, and pooling size is 2x2 with 2 strides.
-* model and environment setting file not necessary
- to be JSON; it is just for showing how to write the structure for data
-* Working in fix some bugs, Linux network socket and fix algorithms..
+* Working in fix some bugs, Linux network socket, and fixing algorithms.
+* Example test is based on 3 x 6 grid world with 1 channel, output layer is 3 
 ___
 ![screen v1 0 5](https://user-images.githubusercontent.com/47798805/186267476-8c950908-5945-46db-9cad-b9aecb8950b0.PNG)
 ___
@@ -42,28 +42,21 @@ ___
 
 ___
 * How to change the example_model.json file for ```--example R```\
-(you can easily edit the example_model.json file for various test for --example R)
+(you can easily edit the example_model.json file for various tests for --example R)
 * **DQN model**\
-```"Model":{"model_name":["DQN"]``` Change the model name from SAC to DQN it work as DQN\
+```"Model":{"model_name":["DQN"]``` Change the model name from SAC to DQN it works as DQN\
 ```"Neural":{"active_layer":[...,"X"]``` Since it is DQN change the last from SOFTMAX to X\
 ```"loss_function":["MSE2"]``` Since it is DQN change the loss(cost) function from KLD to MSE2
 * **PPO model**\
-you can use the same model but change the ```"model_name":["PPO"]```
+```"Model":{"model_name":["PPO"]``` Change the model name from SAC to PPO it work as PPO\
+```"loss_function":["SURROGATE"]``` Since it is PPO change the loss(cost) function from KLD to SURROGATE
 
-## Order of creating and run
-1. ```--create n```: Creating neural network 3 different files. \
-ex) A.json, B.json, C.json.\
-*** For SAC, B and C are should be the same file so after creating B.json copy it as C.\
-2. ```--create s```: Creating the SAC RL model with the above created 3 different neural networks \
-ex) D.json, it includes all neural network data and also the model data.\
-3. ```--create r```: Creating the root rule.\
-ex) R.json, it is the file that has the root rule for the environment file.\
-4. ```--run [model file] [rule file] [max iteration]```\
-ex) ```--run D.json R.json 10000``` max iteration indicates the maximum of each episode.\
-5. If the machine learning is finished write the save file name\
-You can also directly edit the model file and environment rule file
+## Example using
+1. ```--create t```: Creating model and environment file\
+2. ```--example r``` : run example\
+3. If the episode is end, it gives ``example_result.json```
 ### Direct editing data file
-* the model file (json is not required, any format should be like below)
+* The model file (JSON is not required, any format should be like below)
 ```c
 [{
 	"Model":{
@@ -100,11 +93,11 @@ You can also directly edit the model file and environment rule file
 }
 }]
 ```
-_(I don't recommend writing the directly neural net file, please using my editor)_
+_(I don't recommend writing the directly neural net file, please use my editor)_
 * environment rule base file
 For generalizing the reinforcement of machine learning in different environments, 
 I made the rule that follows below
-```cpp
+```CPP
 {
    ///the sequence matter! the order of episodes is following the order of writing.
     "episode_xxxx":[{ // this episode should be in front of the header, the first episode 7 words are important others are just for using distinguish.
@@ -116,7 +109,7 @@ I made the rule that follows below
           ... <-- you can set multiple rewards.
         }
     } ],
-  "episode_yyyy":[{... same structure but you can give specific rule for it} ],
+  "episode_yyyy":[{... same structure but you can give a specific rule for it} ],
     "root":[{ // the root is the basic rule for all episodes should follow, but if the setting were already written in each episode setting, the episode follows its own rule. In other words, if the episode has some empty setting, it follows the root setting.
         "state_setting" : { // this is the as same as above
             "lbd":[comma separated array(float)], // this is the lower bound for the state, the state of the machine can't be less or equal to the lower bound. If some elements of its state array, that elements of the state array which is outside of boundedness reset to the previous status. As same as the explanation of the root, you can give different boundaries by writing in an episode state setting.
@@ -133,137 +126,6 @@ I made the rule that follows below
         "reward_setting": { // this is reward setting as same as above. If one of any reward settings in the episode is empty, it follows the root reward setting.
             "Termination":[(bool)], // this is a termination condition when the machine gets a reward, if it is not set, basic is false.
             "reward":[(float)] // this is the reward number for reward setting.
-        }
-    }]
-}
-```
-### Setting writing tips
-For example, we want to make a 5x5 grid world that finds the shortest path from [0,0] to [4,4].\
-Instead gives the all information of the 5x5 grid world, we want to give specific information to the machine\
-as its position and object position. \
-So the input layer size is [4] and so each state in environments, actions, and rewards are size [4].\
-Such as [player position x, player position y, object position x, object position y]\
-
-1. State setting\
-However, the world is a 5x5 grid and so creating boundaries for it.\
-Let's assume the gird world looks like \
-[0,0,0,0,0]\
-[0,0,0,0,0]\
-[0,0,0,0,0]\
-[0,0,0,0,0]\
-[0,0,0,0,0]\
-Then in the computer display position the left up corner is 0,0 position and right down corner is 5,5
-lower bound [-1,-1,-1,-1] means \
-    [-1,-1,-1,-1,-1]\
-[-1][0,0,0,0,0]\
-[-1][0,0,0,0,0]\
-[-1][0,0,0,0,0]\
-[-1][0,0,0,0,0]\
-[-1][0,0,0,0,0]\
-In state_setting "lbd" : [-1,-1,-1,-1]\_
-Upper bound [5,5,5,5,5] means\
-    [-1,-1,-1,-1,-1]\
-[-1][0,0,0,0,0][5]\
-[-1][0,0,0,0,0][5]\
-[-1][0,0,0,0,0][5]\
-[-1][0,0,0,0,0][5]\
-[-1][0,0,0,0,0][5]\
-    [5,5,5,5,5]\
-In state_setting "ubd" : [5,5,5,5]\_
-Then we can choose the initial position \
-We want to find from [0,0] to [5,5].\
-So the initial position is [0,0,4,4] the first two values indicate the player position and last two values means the goal(object)\
-    [-1,-1,-1,-1,-1]\
-[-1][P,0,0,0,0][5]\
-[-1][0,0,0,0,0][5]\
-[-1][0,0,0,0,0][5]\
-[-1][0,0,0,0,0][5]\
-[-1][0,0,0,0,G][5]\
-    [5,5,5,5,5]\
-In state_setting "ini" : [-1,-1,-1,-1]
-
-2. Action setting\
-We only want to make the player move not the goal(object) moving.\
-And there are 5 different actions, up, down, left, right, and stop.\
-We know the state array is **[player position x, player position y, object position x, object position y]**
-So the actions are in actions_setting\
-"up"      : [0,1,0,0],
-"down"    : [0,-1,0,0],
-"left"    : [-1,0,0,0],
-"right"   : [0,1,0,0],
-"stop"    : [0,0,0,0]
-
-3. Reward setting\
-We want to give a reward when it reaches a goal which means the position of the player and the goal are the same \
-In addition, we want to give a reward point of 1 and terminate the current episode when it reaches the goal.\
-So the reward setting is\
-"termination" : [true]\
-"reward" : [1]\
-"state" : [4,4,4,4]
-
-Thus the final format rule is
-```json
-{
- "root":[{
-        "state_setting" : {
-            "lbd":[-1,-1,-1,-1],
-            "ubd":[5,5,5,5],
-            "ini":[0,0,4,4]
-        },
-        "action_setting" : {
-            "up":[0,1,0,0],
-            "down":[0,-1,0,0],
-            "left":[-1,0,0,0],
-            "right":[1,0,0,0],
-            "stop":[0,0,0,0]
-        },
-        "reward_setting": {
-            "termination":[true],
-            "reward":[1]
-            "state" : [4,4,4,4]
-        }
-    }]
-}
-```
-4. Episode setting\
-After it reaches the goal we want to change its initial position and give the different goal\
-So we want to set each episode in a different state setting but reward and boundaries are the same\
-If you want, you can set the different activities or different reward values.
-However, rule 1 is **"Keep the same state size"**
-```JSON
-{
- "episode_1":[{ 
-        "state_setting" : {
-            "ini":[0,0,4,4]
-        },
-        "reward_setting": {
-            "state":[4,4,4,4]
-        }
-    } ],
- "episode_2":[{ 
-        "state_setting" : {
-            "ini":[0,0,3,2]
-        },
-        "reward_setting": {
-            "state":[3,2,3,2]
-        }
-    } ],
- "root":[{
-        "state_setting" : {
-            "lbd":[-1,-1,-1,-1],
-            "ubd":[5,5,5,5],
-            "ini":[0,0,4,4]
-        },
-        "action_setting" : {
-            "up":[0,1,0,0],
-            "down":[0,-1,0,0],
-            "left":[-1,0,0,0],
-            "right":[1,0,0,0],
-            "stop":[0,0,0,0]
-        },
-        "reward_setting": {
-            "termination":[true],
-            "reward":[1]
         }
     }]
 }
