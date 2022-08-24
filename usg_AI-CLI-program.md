@@ -21,10 +21,19 @@ ___
 * ```--how2use``` : this shows how to use this program
 ## type
 * ```NET(n)``` : this indicates the neural network
-* ```MODEL(m)``` : this is indicates the model algorithm for Reinforcement learning
+* ```MODEL(m)``` : this indicates the model algorithm for Reinforcement learning
 * ```CNN(c)``` : this indicates the CNN layer
 * ```RUL(r)``` : this indicates the environment rule
 * ```TEST(t)```: this is used to create the example files for Rule base CNN + SAC 5x5x5 space
+___
+## etc
+It is difficult to set all rewards for the machine learning rules.\
+So I made some functions for undetermined rewards.\
+* ```"SHARP"```: this is extra reward function it measures the metric for each reward and then calculates the extra reward\
+In other words, the closer to a positive reward it loses the small the reward point, and the closer to a negative reward lose the bigger the reward.
+* ```"TEMPER```: this is extra reward function it compare previous state and current state then calculates
+the extra reward\
+In other words, if it shows a big step it gains a reward but if it shows a small step or don't change the state it does not gain a reward.
 ___
 * How to change the example_model.json file for ```--example R```\
 (you can easily edit the example_model.json file for various tests for --example R)
@@ -117,7 +126,8 @@ I made the rule that follows below
         },
         "reward_setting": { // this is reward setting as same as above. If one of any reward settings in the episode is empty, it follows the root reward setting.
             "Termination":[(bool)], // this is a termination condition when the machine gets a reward, if it is not set, basic is false.
-            "reward":[(float)] // this is the reward number for reward setting.
+            "reward":[(float)], // this is the reward number for reward setting.
+            "reward_fn":[(str)] // this is the reward function for reward policy
         }
     }]
 }
