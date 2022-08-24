@@ -7,7 +7,9 @@
 * Working in fix some bugs, Linux network socket, and fixing algorithms.
 * Example test is based on 3 x 6 grid world with 1 channel, output layer is 3 
 ___
-![image](https://user-images.githubusercontent.com/47798805/186520745-8676a006-73f2-46d1-afe6-580e72909eea.png)
+![image](https://user-images.githubusercontent.com/47798805/186536692-76eb4a8e-e94a-4a70-99bd-6ce7f1e4e2b7.png)
+![image](https://user-images.githubusercontent.com/47798805/186536719-1cc20359-ffbc-4397-9fda-66589f04efaf.png)
+
 ___
 # Functions
 * ```--license```: this shows the license
@@ -19,22 +21,10 @@ ___
 * ```--how2use``` : this shows how to use this program
 ## type
 * ```NET(n)``` : this indicates the neural network
-* ```SAC(s)``` : this indicates the SAC RL model (incompleted)
-* ```DQN(d)``` : this indicates the DQN RL model (random shuffle with greedy epsilon)
-* ```CNN(c)``` : this indicates the CNN layer for Neural Networks
-* ```PPO(p)``` : this indicates the PPO RL model
+* ```MODEL(m)``` : this is indicates the model algorithm for Reinforcement learning
+* ```CNN(c)``` : this indicates the CNN layer
 * ```RUL(r)``` : this indicates the environment rule
 * ```TEST(t)```: this is used to create the example files for Rule base CNN + SAC 5x5x5 space
-___
-## Neural network creating
-![image](https://user-images.githubusercontent.com/47798805/186521116-c693677c-4256-41da-9266-d69e959ed22c.png)\
-![image](https://user-images.githubusercontent.com/47798805/186522036-4d7c3d08-f8f3-443f-b62a-1cdc3010d2f7.png)\
-![image](https://user-images.githubusercontent.com/47798805/186522189-8e7df3ac-cf41-43c9-a905-15bdbcc4e38c.png)\
-![image](https://user-images.githubusercontent.com/47798805/186522322-6561d76d-0aed-40df-a9b4-5209d84f633d.png)
-
-___
-## Convolutional network layer option list
-
 ___
 * How to change the example_model.json file for ```--example R```\
 (you can easily edit the example_model.json file for various tests for --example R)
