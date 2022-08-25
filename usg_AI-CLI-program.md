@@ -1,4 +1,5 @@
-# V1.1.3 --alpha
+# V1.1.5 --alpha
+* Add setting function for console print out the short form
 * FIX algorithm for PPO (now you must use a surrogate algorithm for it) and SAC (double Q critic minimum selection is fixed)
 * Inner base the extra reward which bases on a metric sharp reward system (it will be removed) 
 * Socket TCP/IP multicast network is removed
@@ -8,7 +9,8 @@
 * Example creates based on 3 x 6 [1] channel grid world with SAC
 * Example in folder is based on 3 x 6 x 2 [2] channel grid world with PPO
 ___
-![image](https://user-images.githubusercontent.com/47798805/186536692-76eb4a8e-e94a-4a70-99bd-6ce7f1e4e2b7.png)
+![image](https://user-images.githubusercontent.com/47798805/186578529-fafe98be-6a68-474c-8252-c295c7899e7e.png)
+
 ![image](https://user-images.githubusercontent.com/47798805/186536719-1cc20359-ffbc-4397-9fda-66589f04efaf.png)
 
 ___
@@ -20,6 +22,7 @@ ___
 * ```--create [type]``` : this creates the neural network, RL model, and environment rule
 * ```--check [type]``` : this displays the created file for the neural network, RL model, and environment file
 * ```--how2use``` : this shows how to use this program
+* ```--setting``` : create and set the setting file for usg_AI program
 ## type
 * ```NET(n)``` : this indicates the neural network
 * ```MODEL(m)``` : this indicates the model algorithm for Reinforcement learning
