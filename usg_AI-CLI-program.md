@@ -1,11 +1,12 @@
-# V1.1.0 --alpha
+# V1.1.3 --alpha
 * FIX algorithm for PPO (now you must use a surrogate algorithm for it) and SAC (double Q critic minimum selection is fixed)
 * Inner base the extra reward which bases on a metric sharp reward system (it will be removed) 
 * Socket TCP/IP multicast network is removed
-* CNN is not working for multiple channels now (only one channel is allowed)
+* CNN is working for multiple channels; the same number of CNN is required for the number of channels.
 * CNN kernel is 3x3 with 1 stride, padding size also 1 with 0, and pooling size is 2x2 with 2 strides.
 * Working in fix some bugs, Linux network socket, and fixing algorithms.
-* Example test is based on 3 x 6 grid world with 1 channel, output layer is 3 
+* Example creates based on 3 x 6 [1] channel grid world with SAC
+* Example in folder is based on 3 x 6 x 2 [2] channel grid world with PPO
 ___
 ![image](https://user-images.githubusercontent.com/47798805/186536692-76eb4a8e-e94a-4a70-99bd-6ce7f1e4e2b7.png)
 ![image](https://user-images.githubusercontent.com/47798805/186536719-1cc20359-ffbc-4397-9fda-66589f04efaf.png)
