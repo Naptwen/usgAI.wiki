@@ -1,13 +1,6 @@
-# V1.1.5 --alpha
-* Add setting function for console print out the short form
-* FIX algorithm for PPO (now you must use a surrogate algorithm for it) and SAC (double Q critic minimum selection is fixed)
-* Inner base the extra reward which bases on a metric sharp reward system (it will be removed) 
-* Socket TCP/IP multicast network is removed
-* CNN is working for multiple channels; the same number of CNN is required for the number of channels.
-* CNN kernel is 3x3 with 1 stride, padding size also 1 with 0, and pooling size is 2x2 with 2 strides.
-* Working in fix some bugs, Linux network socket, and fixing algorithms.
-* Example creates based on 3 x 6 [1] channel grid world with SAC
-* Example in folder is based on 3 x 6 x 2 [2] channel grid world with PPO
+# V1.2.0 --alpha
+1. Run setting options.
+2. New feature for parallel threading algorithm for a global network with agents whose number is based on the number of episodes.
 ___
 ![image](https://user-images.githubusercontent.com/47798805/186578529-fafe98be-6a68-474c-8252-c295c7899e7e.png)
 
