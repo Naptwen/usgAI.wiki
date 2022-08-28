@@ -1,6 +1,7 @@
-# V1.2.0 --alpha
+# V2.0.0 --alpha
 1. Run setting options.
 2. New feature for parallel threading algorithm for a global network with agents whose number is based on the number of episodes.
+3. New feature for GPGPU parallel calculations in OpenCL v3.0
 ___
 ![image](https://user-images.githubusercontent.com/47798805/186578529-fafe98be-6a68-474c-8252-c295c7899e7e.png)
 
@@ -16,6 +17,12 @@ ___
 * ```--check [type]``` : this displays the created file for the neural network, RL model, and environment file
 * ```--how2use``` : this shows how to use this program
 * ```--setting``` : create and set the setting file for usg_AI program
+## setting option
+* ```multion``` : On multi-asynchronizing threading for the program
+* ```multioff``` : Off multi-asynchronizing threading for the program
+* ```gpuon``` : On OpenCL v3.0 operation.
+* ```gpuoff``` : Off OpenCL v3.0 operation.
+
 ## type
 * ```NET(n)``` : this indicates the neural network
 * ```MODEL(m)``` : this indicates the model algorithm for Reinforcement learning
