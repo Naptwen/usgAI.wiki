@@ -22,8 +22,8 @@ ___
 * ```short```: show long information for reinforcement neural networking learning
 * ```multion``` : On multi-asynchronizing threading for the program
 * ```multioff``` : Off multi-asynchronizing threading for the program
-* ```gpuon``` : On OpenCL v3.0 operation.
-* ```gpuoff``` : Off OpenCL v3.0 operation.
+* ```gpuon``` : On OpenCL v3.0 operation. (using this more than 1000000 size)
+* ```gpuoff``` : Off OpenCL v3.0 operation. (using this more than 1000000 size)
 
 ## type
 * ```NET(n)``` : this indicates the neural network
