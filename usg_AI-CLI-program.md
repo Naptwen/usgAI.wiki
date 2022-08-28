@@ -17,7 +17,9 @@ ___
 * ```--check [type]``` : this displays the created file for the neural network, RL model, and environment file
 * ```--how2use``` : this shows how to use this program
 * ```--setting``` : create and set the setting file for usg_AI program
-## setting option
+## setting options
+* ```long``` : show long information for reinforcement neural networking learning
+* ```short```: show long information for reinforcement neural networking learning
 * ```multion``` : On multi-asynchronizing threading for the program
 * ```multioff``` : Off multi-asynchronizing threading for the program
 * ```gpuon``` : On OpenCL v3.0 operation.
