@@ -1,7 +1,10 @@
-# V2.0.0 --alpha
+# V2.0.1 --alpha
 1. Run setting options.
 2. New feature for parallel threading algorithm for a global network with agents whose number is based on the number of episodes.
 3. New feature for GPGPU parallel calculations in OpenCL v3.0
+4. For loading problem add application base64 encoding decoding source code from
+     Copyright (C) 2004-2017, 2020, 2021 René Nyffenegger
+     https://renenyffenegger.ch/notes/development/Base64/Encoding-and-decoding-base-64-with-cpp
 ___
 ![image](https://user-images.githubusercontent.com/47798805/186578529-fafe98be-6a68-474c-8252-c295c7899e7e.png)
 
