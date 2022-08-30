@@ -2,7 +2,8 @@
 1. Run setting options.
 2. New feature for parallel threading algorithm for a global network with agents whose number is based on the number of episodes.
 3. New feature for GPGPU parallel calculations in OpenCL v3.0
-4. For loading problem add application base64 encoding decoding source code from
+4. Fix bug in OpenCL algorithm, and speed up up up up! by pre-compiling and some macro
+5. For loading problem add application base64 encoding decoding source code from
      Copyright (C) 2004-2017, 2020, 2021 René Nyffenegger
      https://renenyffenegger.ch/notes/development/Base64/Encoding-and-decoding-base-64-with-cpp
 ___
