@@ -1,4 +1,4 @@
-# V2.0.1 --alpha
+# V2.1.0 --alpha
 1. Run setting options.
 2. New feature for parallel threading algorithm for a global network with agents whose number is based on the number of episodes.
 3. New feature for GPGPU parallel calculations in OpenCL v3.0
